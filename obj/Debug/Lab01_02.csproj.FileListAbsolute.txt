@@ -1,0 +1,7 @@
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\obj\Debug\Lab01_02.csproj.AssemblyReference.cache
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\obj\Debug\Lab01_02.csproj.CoreCompileInputs.cache
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\bin\Debug\Lab01-02.exe.config
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\bin\Debug\Lab01-02.exe
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\bin\Debug\Lab01-02.pdb
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\obj\Debug\Lab01-02.exe
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Lab01-02\obj\Debug\Lab01-02.pdb

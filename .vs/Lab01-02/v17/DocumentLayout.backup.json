@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C61AEFC-9FC9-4DD1-B4E7-1A21FE12A00A}|Lab01-02.csproj|c:\\users\\nduy1\\onedrive\\m\u00E1y t\u00EDnh\\cisco\\lab01-02\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C61AEFC-9FC9-4DD1-B4E7-1A21FE12A00A}|Lab01-02.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C61AEFC-9FC9-4DD1-B4E7-1A21FE12A00A}|Lab01-02.csproj|c:\\users\\nduy1\\onedrive\\m\u00E1y t\u00EDnh\\cisco\\lab01-02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C61AEFC-9FC9-4DD1-B4E7-1A21FE12A00A}|Lab01-02.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Lab01_02||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C61AEFC-9FC9-4DD1-B4E7-1A21FE12A00A}|Lab01_02.csproj|c:\\users\\nduy1\\onedrive\\m\u00E1y t\u00EDnh\\cisco\\lab01-02\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 146,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab01_02",
+              "DocumentMoniker": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Lab01_02.csproj",
+              "RelativeDocumentMoniker": "Lab01_02.csproj",
+              "ToolTip": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Lab01_02.csproj",
+              "RelativeToolTip": "Lab01_02.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-15T14:34:07.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Student.cs*",
+              "RelativeToolTip": "Student.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:25:49.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nduy1\\OneDrive\\M\u00E1y t\u00EDnh\\cisco\\Lab01-02\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAALAAAAAAAAAAAAAwwLwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:21:28.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
